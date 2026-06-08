@@ -12,7 +12,6 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-─
 st.markdown("""
 <style>
     /* ---- fonts & base ---- */
@@ -68,7 +67,7 @@ def get_model():
     return load_model("model.pkl")
 
 model, feature_names = get_model()
-─
+
 st.markdown("""
 <div class="hero">
   <h1>🛡️ Credit Card Fraud Detector</h1>
